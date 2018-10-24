@@ -1,0 +1,158 @@
+1.login.do  
+    
+    success:
+    {
+       status:0
+       msg:"登陆成功"
+       data:{
+           username:"admin"
+           password:""
+           phone:"12345678"
+           mail:"12345678910@bbb.com"
+           question1:""
+           answer1:""
+           question2:""
+           answer2:""
+           question3:""
+           answer3:""
+           create_time:""
+       }
+   }
+
+   fail:
+   {
+       status:1
+       msg:"登陆失败"
+   }
+
+2.logout.do
+
+   success:
+   {
+       status:0
+       msg:"注销成功"
+   }
+
+   fail:
+   {
+       status:1
+       msg:"注销失败"
+   }
+
+3.register.do
+
+    success:
+    {
+        status:0
+        data:{
+            username:"8888888888"
+            phone:"8888-8888"
+            mail:"88888866666@qq.com"
+            question1:""
+            answer1:""
+            question2:""
+            answer2:""
+            question3:""
+            answer3:""
+        }
+        msg:"注册成功"
+    }
+
+    fail:
+    {
+        status:1
+        msg:"注册失败"
+    }
+
+4.get_information.do
+  
+  success:
+  {
+      status:0
+      data:{
+           username:"admin"
+           password:""
+           phone:"12345678"
+           mail:"12345678910@bbb.com"
+           question1:""
+           answer1:""
+           question2:""
+           answer2:""
+           question3:""
+           answer3:""
+           create_time:""
+      }
+
+    
+  }
+
+  fail:
+  {
+      status:1
+      msg:"获取信息失败"
+  }
+
+
+5.change_information.do
+      
+      success:
+      {
+          status:0
+          data:{
+              username:"admin"
+              password:""
+              phone:"12345678"
+              mail:"12345678910@bbb.com"
+              question1:""
+              answer1:""
+              question2:""
+              answer2:""
+              question3:""
+              answer3:""
+          }
+          msg:"修改成功"
+      }
+
+      fail:
+      {
+          status:1
+          msg:"修改失败"
+      }
+
+6.reset_pwd_without_logging.do
+    
+    success:
+    {
+        status:0
+        data:
+        {
+            username:"12345678"
+            oldPassword:""
+            newPassword:""
+        }
+        msg:"重置密码成功"
+    }
+
+    fail:
+    {
+        status:1
+        msg:"重置密码失败"
+    }
+
+7.reset_pwd_with_logging.do
+    
+    success:
+    {
+        status:0
+        data:{
+            oldPassword:""
+            newPassword:""
+        }
+        msg:"重置密码成功"
+    }
+    
+    fail:
+    {
+        status:1
+        msg:"重置密码失败"
+    }
